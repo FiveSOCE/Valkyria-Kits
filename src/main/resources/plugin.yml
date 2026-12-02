@@ -11,7 +11,7 @@ softdepend: [MiraCosmetics]
 commands:
   valkyriakits:
     description: Opens MiraKits or directly grants a kit.
-    usage: /mirakits [admin|grant <player> <kit>]
+    usage: /valkyriakits [admin|grant <player> <kit>]
     aliases: [mirakits, mkits]
 
 permissions:
@@ -21,3 +21,13 @@ permissions:
   mirakits.admin:
     description: Allows ValkyriaKits administration and direct bypass kit grants.
     default: op
+  valkyriakits.use:
+    description: Valkyria compatibility alias for mirakits.use.
+    default: true
+    children:
+      mirakits.use: true
+  valkyriakits.admin:
+    description: Valkyria compatibility alias for mirakits.admin.
+    default: op
+    children:
+      mirakits.admin: true
