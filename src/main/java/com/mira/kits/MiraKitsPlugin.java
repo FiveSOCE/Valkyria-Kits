@@ -40,7 +40,7 @@ public class MiraKitsPlugin extends JavaPlugin {
 
         Plugin essentialsPlugin = getServer().getPluginManager().getPlugin("Essentials");
         if (!(essentialsPlugin instanceof IEssentials essentialsApi) || !essentialsPlugin.isEnabled()) {
-            throw new IllegalStateException("MiraKits requires an enabled EssentialsX plugin.");
+            throw new IllegalStateException("ValkyriaKits requires an enabled EssentialsX plugin.");
         }
         essentials = essentialsApi;
 
