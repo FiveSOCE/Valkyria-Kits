@@ -9,9 +9,9 @@ EssentialsX remains authoritative for kit contents and cooldown storage while Mi
 | Server target | Java | Final JAR name | Download |
 | --- | --- | --- | --- |
 | **Paper 1.18.2** | 17 | `MiraKits_1.18.2.jar` | [Download 1.18.2 JAR](https://github.com/FiveSOCE/Valkyria-Kits/releases/download/dev-1.18.2/MiraKits_1.18.2.jar) |
-| **Paper 1.21.11–26.3** | Java 21 baseline; Paper 26.3 requires Java 25 | `ValkyriaKits_1.21.11-26.3.jar` | [Modern releases — CI pending](https://github.com/FiveSOCE/Valkyria-Kits/releases) |
+| **Paper 1.21.11–26.3** | Java 21 baseline; Paper 26.3 requires Java 25 | `ValkyriaKits_1.21.11-26.3.jar` | [Download modern ValkyriaKits JAR](https://github.com/FiveSOCE/Valkyria-Kits/releases/download/valkyria-modern-1.21.11-26.3/ValkyriaKits_1.21.11-26.3.jar) |
 
-**Build status:** ValkyriaKits rebranded modern JAR is waiting on CI compilation and release asset verification. Original 1.18.2 Mira JAR remains unchanged. In-game migration testing is outstanding.
+**Build status:** ValkyriaKits passed the configured modern compilation jobs and its correctly named release JAR was downloaded and verified in CI. In-game testing remains outstanding.
 
 **Installation:** Back up plugin data, remove older JAR copies and install only the build matching your server. Never install both builds together.
 
