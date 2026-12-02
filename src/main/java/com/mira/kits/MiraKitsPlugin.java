@@ -21,7 +21,7 @@ import org.bukkit.command.PluginCommand;
 import org.bukkit.plugin.Plugin;
 import org.bukkit.plugin.java.JavaPlugin;
 
-public final class MiraKitsPlugin extends JavaPlugin {
+public class MiraKitsPlugin extends JavaPlugin {
     private MiraCore core;
     private IEssentials essentials;
     private KitMetadataStore metadata;
@@ -34,6 +34,7 @@ public final class MiraKitsPlugin extends JavaPlugin {
 
     @Override
     public void onEnable() {
+        ValkyriaDataMigration.migrate(this, "MiraKits");
         saveDefaultConfig();
         core = MiraCoreProvider.require();
 
@@ -52,7 +53,7 @@ public final class MiraKitsPlugin extends JavaPlugin {
         ChatPromptService prompts = new ChatPromptService(this, core, kits, sessions, gui);
         api = new MiraKitsApiImpl(gui, kits);
 
-        core.modules().register(this, "MiraKits");
+        core.modules().register(this, "ValkyriaKits");
         core.services().register(MiraKitsApi.class, api);
 
         getServer().getPluginManager().registerEvents(prompts, this);
@@ -61,7 +62,7 @@ public final class MiraKitsPlugin extends JavaPlugin {
         getServer().getPluginManager().registerEvents(new KitClaimGuardListener(this, core, kits), this);
 
         MiraKitsCommand executor = new MiraKitsCommand(core, gui, kits);
-        PluginCommand command = getCommand("mirakits");
+        PluginCommand command = getCommand("valkyriakits");
         if (command == null) {
             core.modules().setHealth(this, ModuleHealth.UNHEALTHY, "mirakits command missing from plugin.yml");
             throw new IllegalStateException("mirakits command missing from plugin.yml");
@@ -71,7 +72,7 @@ public final class MiraKitsPlugin extends JavaPlugin {
 
         core.modules().setHealth(this, ModuleHealth.HEALTHY,
                 "EssentialsX kits, event windows, temporary kit gating and direct console grants ready");
-        getLogger().info("MiraKits v" + getPluginMeta().getVersion() + " enabled with " + kits.kitIds().size() + " Essentials kit(s).");
+        getLogger().info("ValkyriaKits v" + getPluginMeta().getVersion() + " enabled with " + kits.kitIds().size() + " Essentials kit(s).");
     }
 
     @Override
