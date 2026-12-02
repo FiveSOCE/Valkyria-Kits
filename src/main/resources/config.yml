@@ -1,4 +1,4 @@
-# MiraKits is a GUI layer over EssentialsX kits. Essentials kits.yml remains
+# ValkyriaKits is a GUI layer over EssentialsX kits. Essentials kits.yml remains
 # the source of truth for kit existence, contents and cooldowns.
 
 intercept-essentials-kit-commands: true
@@ -21,5 +21,5 @@ event-kits:
 # Optional permanent classification for one-time temporary kits.
 # Event-window kits above are automatically treated as temporary.
 # You can also list normal Essentials kit IDs here to force them into
-# Mirakits.Temp.<KitName> one-time permission mode without an event window.
+# ValkyriaKits.Temp.<KitName> one-time permission mode without an event window.
 temporary-kits: []
